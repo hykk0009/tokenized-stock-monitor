@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-21T06:09:54Z",
+ "ts": "2026-12-21T14:37:31Z",
  "robinhood": 42,
  "binance": 0,
  "binance_host": null,
  "hyperliquid": 13,
- "bsc": 4,
+ "bsc": 1,
  "rows": 44,
  "funding_new": 0
 }
