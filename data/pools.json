@@ -2,33 +2,33 @@
  "NVDA": {
   "addr": "0x720117a6d678ef37cf9792df051da87f5809d117",
   "name": "NVDAB / USDT",
-  "ts": 1798388732,
-  "lowfee_liq_usd": 202011,
-  "lowfee_vol24_usd": 76852,
+  "ts": 1798417571,
+  "lowfee_liq_usd": 192593,
+  "lowfee_vol24_usd": 152917,
   "lowfee_pools": 2
  },
  "TSLA": {
   "addr": "0xf449d597cef44fcb9fdba861427d066c585c450d",
   "name": "TSLAB / USDT",
-  "ts": 1798388732,
-  "lowfee_liq_usd": 29840,
-  "lowfee_vol24_usd": 28078,
+  "ts": 1798417571,
+  "lowfee_liq_usd": 29752,
+  "lowfee_vol24_usd": 20606,
   "lowfee_pools": 1
  },
  "AAPL": {
   "addr": "0x755f5baa43f692550aa46be662240eeb99ae7502",
   "name": "AAPLB / USDT",
-  "ts": 1798388732,
-  "lowfee_liq_usd": 20717,
-  "lowfee_vol24_usd": 34061,
+  "ts": 1798417571,
+  "lowfee_liq_usd": 20489,
+  "lowfee_vol24_usd": 34163,
   "lowfee_pools": 2
  },
  "SPCX": {
   "addr": "0xa88adfacfff81a5e6e22379dd6c876dcb3ae3738e702d65706b323cdf5312662",
   "name": "SPCXB / USDT 0.036%",
-  "ts": 1798388732,
-  "lowfee_liq_usd": 363320,
-  "lowfee_vol24_usd": 372536,
+  "ts": 1798417571,
+  "lowfee_liq_usd": 355426,
+  "lowfee_vol24_usd": 473785,
   "lowfee_pools": 3
  }
 }
